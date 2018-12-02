@@ -7,6 +7,9 @@
 # 一、创建钱包
 
 ![pic18](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p018.png)
+![pic19](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p019.png)
+![pic20](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p020.png)
+![pic21](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p021.png)
 
 
 # 二、 导出/导入钱包
