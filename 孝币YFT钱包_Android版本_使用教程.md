@@ -3,9 +3,9 @@
 
 * [二、导出/导入钱包](#二-导出导入钱包)
 
-    [2.1 使用Keystore方式导入](#21-使用keystore方式导入)
+      [2.1 使用Keystore方式导入](#21-使用keystore方式导入)
 
-    [2.2 使用私钥二维码导入](#22-使用私钥二维码导入)
+      [2.2 使用私钥二维码导入](#22-使用私钥二维码导入)
 
 * [三、发送token](#三发送token)
 
@@ -38,4 +38,10 @@
 
 
 # 三、发送Token
+
+![pic31](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p031.png)
+![pic32](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p032.png)
+![pic33](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p033.png)
+![pic34](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p034.png)
+![pic35](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p035.png)
 
