@@ -1,9 +1,14 @@
 【目录】
 * [一、创建钱包](#一创建钱包)
+
 * [二、导出/导入钱包](#二-导出导入钱包)
-    2.1 使用Keystore方式导入
-    2.2 使用私钥二维码导入
+
+    [2.1 使用Keystore方式导入](#21-使用keystore方式导入)
+
+    [2.2 使用私钥二维码导入](#22-使用私钥二维码导入)
+
 * [三、发送token](#三发送token)
+
 -----
 
 # 一、创建钱包
@@ -26,6 +31,10 @@
 ![pic28](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p028.png)
 
 ### 2.2 使用私钥二维码导入
+
+![pic29](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p029.png)
+![pic30](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p030.png)
+
 
 # 三、发送Token
 
