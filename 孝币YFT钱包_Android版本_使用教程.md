@@ -34,6 +34,7 @@
 
 ![pic29](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p029.png)
 ![pic30](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p030.png)
+![pic31](https://raw.githubusercontent.com/johnhillatg/trust-wallet-android-source/master/image/p031.png)
 
 
 # 三、发送Token
